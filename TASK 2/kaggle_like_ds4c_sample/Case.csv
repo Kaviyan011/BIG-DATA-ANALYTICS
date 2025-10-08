@@ -1,0 +1,6 @@
+case_id,province,city,group,infection_case,confirmed,latitude,longitude,date
+1,Seoul,Jongno,1,Shincheonji Church,120,37.5729,126.9794,2020-02-20
+2,Daegu,Daegu,1,Shincheonji Church,521,35.8714,128.6014,2020-02-21
+3,Busan,Busan,1,Overseas Inflow,5,35.1796,129.0756,2020-02-25
+4,Seoul,Geumcheon,2,Contact with patient,30,37.4560,126.8870,2020-03-01
+5,Jeju,Jeju,2,Unknown,2,33.4996,126.5312,2020-03-05

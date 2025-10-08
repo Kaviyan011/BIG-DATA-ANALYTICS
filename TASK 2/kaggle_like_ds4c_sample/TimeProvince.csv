@@ -1,0 +1,7 @@
+date,province,confirmed,released,deceased
+2020-02-20,Seoul,120,5,0
+2020-02-21,Daegu,521,20,2
+2020-02-25,Busan,5,0,0
+2020-03-01,Seoul,30,2,0
+2020-03-05,Jeju,2,0,0
+2020-03-06,Daegu,100,4,1
